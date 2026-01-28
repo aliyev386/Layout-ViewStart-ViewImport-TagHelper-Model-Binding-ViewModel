@@ -1,0 +1,51 @@
+﻿﻿<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+            <div class="p-5 shadow-lg rounded-5 bg-white border-0">
+
+                <div class="mb-4">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-success bg-opacity-10 rounded-circle" style="width: 100px; height: 100px;">
+                        <i class="bi bi-check2-all text-success" style="font-size: 3rem;"></i>
+                    </div>
+                </div>
+
+                <h2 class="fw-bold text-dark mb-2">Əməliyyat Uğurludur!</h2>
+                <p class="text-muted mb-4 fs-5">Seçilmiş məhsul sistemdən tamamilə silindi. Artıq siyahıda görünməyəcək.</p>
+
+                <div class="d-grid gap-2">
+                    <a asp-controller="Product"
+                       asp-action="GetProducts"
+                       class="btn btn-success btn-lg rounded-pill shadow-sm py-3 fw-bold">
+                        <i class="bi bi-arrow-left me-2"></i> Siyahıya qayıt
+                    </a>
+
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-link text-decoration-none text-muted mt-2">
+                        Ana səhifəyə keç
+                    </a>
+                </div>
+
+            </div>
+
+            <p class="mt-4 text-secondary small">
+                <i class="bi bi-info-circle"></i> Səhvən sildinizsə, adminlə əlaqə saxlayın.
+            </p>
+        </div>
+    </div>
+</div>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<style>
+    body {
+        background-color: #f8f9fa;
+    }
+
+    .rounded-5 {
+        border-radius: 2rem !important;
+    }
+
+    .container {
+        animation: fadeInUp 0.5s ease-out;
+    }
+
+</style>
